@@ -24,7 +24,6 @@ fn int? solve1()
 		int order = TRANSLATION[instr];
 		int diff = order - current;
 		steps += diff == 0 ? 6 : (6 + diff) % 6;
-		//io::printfn("%c: diff: %s steps: %s", instr, diff, steps);
 		current = order;
 	}
 	return steps;
