@@ -1,5 +1,5 @@
 /*
- * Advent of Code 2026 day 1
+ * Advent of Code 2026 day 4
  * Sample solution demonstrating C3 language and standard library.
  */
 import std::io, std::time, std::sort;
